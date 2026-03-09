@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "1046624387826",
+    "project_id": "security-app-30b64",
+    "storage_bucket": "security-app-30b64.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1046624387826:android:59f9972b49cd4aba7fc66b",
+        "android_client_info": {
+          "package_name": "com.example.open_labs_2"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCvv7thkxLQzTtaxtQY0CLqZg5Q4DHGlJ0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1046624387826:android:423cc81777dee5a67fc66b",
+        "android_client_info": {
+          "package_name": "com.example.securityapp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCvv7thkxLQzTtaxtQY0CLqZg5Q4DHGlJ0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
